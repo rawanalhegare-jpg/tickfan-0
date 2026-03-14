@@ -1,20 +1,8 @@
-{
-  "compilerOptions": {
-    "target": "ES2020",
-    "useDefineForClassFields": true,
-    "lib": ["ES2020", "DOM", "DOM.Iterable"],
-    "module": "ESNext",
-    "skipLibCheck": true,
-    "moduleResolution": "Node",
-    "allowSyntheticDefaultImports": true,
-    "esModuleInterop": true,
-    "strict": false,
-    "forceConsistentCasingInFileNames": true,
-    "resolveJsonModule": true,
-    "isolatedModules": true,
-    "noEmit": true,
-    "jsx": "react-jsx"
-  },
-  "include": ["src"],
-  "references": []
-}
+21:04:22.763 Running build in Washington, D.C., USA (East) – iad1
+21:04:22.764 Build machine configuration: 4 cores, 8 GB
+21:04:22.866 Cloning github.com/rawanalhegare-jpg/tickfan-1 (Branch: main, Commit: e1d146d)
+21:04:22.867 Previous build caches not available.
+21:04:23.130 Cloning completed: 264.000ms
+21:04:23.508 Running "vercel build"
+21:04:24.183 Vercel CLI 50.32.4
+21:04:24.759 Running "install" command: `npm install --legacy-peer-deps`...
